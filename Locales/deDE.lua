@@ -1,0 +1,51 @@
+-- CritBurst localization: German
+if GetLocale() ~= "deDE" then return end
+local _, ns = ...
+local L = ns.L
+
+L["CritBurst bug report"] = "CritBurst-Fehlerbericht"
+L["Select all (to copy)"] = "Alles markieren (zum Kopieren)"
+L["Refresh"] = "Aktualisieren"
+L["Clear log"] = "Protokoll leeren"
+L["Close"] = "Schließen"
+L["Report a bug"] = "Fehler melden"
+
+-- /cb help
+L["Commands (also /critburst):"] = "Befehle (auch /critburst):"
+L["Technical commands (everything is also in /cb report):"] = "Technische Befehle (alles steht auch in /cb report):"
+L["More (technical): |cffffd200/cb help dev|r"] = "Mehr (technisch): |cffffd200/cb help dev|r"
+L["open the settings"] = "Einstellungen öffnen"
+L["something wrong with the numbers? Shows the last minute (always recorded, open it any time after) to copy and send"] = "Stimmt was mit den Zahlen nicht? Zeigt die letzte Minute (wird immer aufgezeichnet, also auch nachträglich öffnen) zum Kopieren und Schicken"
+L["right after a missing or wrong number: marks the moment, then open /cb report (now or after the fight)"] = "Direkt nach einer fehlenden oder falschen Zahl: markiert den Moment, danach /cb report öffnen (sofort oder nach dem Kampf)"
+L["is the smart filter working? Lines, shown and left-out hits, K.O.s"] = "Läuft der Filter? Kampflog-Zeilen, gezeigte und weggelassene Treffer, K.O.s"
+L["start the Combat Log lines by hand (if your attacks come without lines)"] = "Kampflog-Zeilen von Hand starten (wenn deine Angriffe ohne Zeilen kommen)"
+L["on/off: why hits are left out, printed in chat"] = "an/aus: warum Treffer weggelassen werden, im Chat"
+L["on/off: the 2 seconds before a death or a left-out hit, printed in chat"] = "an/aus: die 2 Sekunden vor einem Tod oder weggelassenen Treffer, im Chat"
+L["with trace on: print the last 5 seconds now (e.g. right after a wrong number)"] = "mit trace an: die letzten 5 Sekunden jetzt im Chat zeigen"
+
+L.REPORT_INTRO = "Die letzte Minute wird immer aufgezeichnet. Stimmt etwas mit den Zahlen nicht? Kopiere diesen Text und schick ihn an den Entwickler von CritBurst, z. B. über Discord. "
+    .. "Er enthält keine Charakter- oder Realmnamen. Tipp: Direkt nach einer fehlenden oder falschen Zahl |cffffd200/cb mark|r eingeben, dann dieses Fenster öffnen."
+L.COPY_HINT = "Text markiert: Jetzt |cffffd200Strg+C|r drücken (Mac: |cffffd200Cmd+C|r) und mit Strg+V einfügen. "
+    .. "WoW erlaubt Addons nicht, selbst etwas in die Zwischenablage zu legen."
+L.MARKED = "Markiert. Öffne |cffffd200/cb report|r jetzt oder nach dem Kampf: Er zeigt, was direkt vor diesem Moment passiert ist (bis zu 3 Minuten danach)."
+L.LOG_CLEARED = "Protokoll des Fehlerberichts geleert."
+L.REPORT_TIP = "Öffnet ein Fenster mit allem, was man braucht, um herauszufinden, warum eine Zahl fehlte, falsch war oder zu viele kamen: "
+    .. "deine Einstellungen, Lua-Fehler und was CritBurst bei jedem Treffer entschieden hat. Wie |cffffd200/cb report|r."
+
+L.H_ERRORS = "CritBurst hatte %d Lua-Fehler. Sie stehen weiter unten."
+L.H_OFF = "CritBurst ist ausgeschaltet (Reiter Allgemein)."
+L.H_DRY = "Beim Kämpfen kommen keine Kampflog-Zeilen: CritBurst kann deine Treffer nicht von fremden unterscheiden. Allein zeigt es jeden Treffer auf dein Ziel, in der Gruppe keinen. Öffne einmal den Kampflog-Reiter im Chat und stell ihn auf 'Meine Aktionen', oder gib /cb start ein."
+L.H_NOLINES = "In dieser Sitzung kam noch keine Kampflog-Zeile. Wenn Zahlen fehlen: Kampflog-Reiter im Chat einmal öffnen oder /cb start eingeben."
+L.H_CASTS = "%d deiner Angriffs-Zauber kamen ohne Kampflog-Zeile: Die Zeilen laufen vielleicht nicht (/cb start)."
+L.H_FILTERED_OFF = "Die Kampflog-Zeilen für Addons sind gerade ausgeschaltet."
+L.H_GROUP_HIDE = "Du bist in einer Gruppe und 'In a group' steht auf '%s': keine CritBurst-Zahlen auf Gegnern."
+L.H_GROUP_SMART = "Du bist in einer Gruppe: Ab und zu kann ein fremder Treffer, der im selben Moment wie deiner landet, als deiner erscheinen (WoW sagt Addons nicht, wer getroffen hat)."
+L.H_LEFTOUT = "%d Treffer wurden weggelassen, weil keine Kampflog-Zeile und kein Schwung von dir passte (%d körperlich, %d magisch). Siehe 'NOT SHOWN (left out)' im Protokoll."
+L.H_BELOWMIN = "%d Zahlen wurden von 'Hide small numbers' versteckt (unter %d)."
+L.H_CRITSONLY = "'Only crits' ist an: normale Treffer werden nicht gezeigt."
+L.H_MODE_TARGET = "%d Treffer auf anderen Mobs wurden nicht gezeigt: Zahlen erscheinen nur auf deinem aktuellen Ziel ('Show numbers on')."
+L.H_MERGE = "'Add up rapid hits' ist an: schnelle Treffer werden zu einer Zahl zusammengezählt."
+L.H_BLIZZ = "Blizzards eigene Schadenszahlen sind auch an: Manche Zahlen, die du siehst, sind vielleicht von Blizzard."
+L.H_OTHER = "Andere Addons, die Zahlen zeigen könnten, sind geladen: %s. Manche Zahlen kommen vielleicht von ihnen."
+L.H_NOTATTACK = "%d Treffer auf Einheiten, die du nicht angreifen kannst, wurden ignoriert (z. B. ein freundlicher NPC, der getroffen wird)."
+L.H_NONE = "Nichts Auffälliges gefunden. Das Protokoll unten zeigt Treffer für Treffer, warum eine Zahl gezeigt wurde oder nicht."

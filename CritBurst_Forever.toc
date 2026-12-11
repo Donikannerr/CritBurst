@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffff8800Crit|r|cffffd200Burst|r
+## Notes: Flashy damage numbers for WoW Forever: crit bursts, shake, mega hits, school colors. Type /cb for settings.
+## Notes-deDE: Schicke Schadenszahlen mit Effekten (Crit-Explosionen, Shake, Mega-Treffer, Schul-Farben). /cb fuer Einstellungen.
+## Author: Can
+## Version: 1.15.0
+## SavedVariables: CritBurstDB
+## IconTexture: Interface\Icons\Spell_Fire_Fireball02
+## AddonCompartmentFunc: CritBurst_OpenSettings
+## Category: Combat
+
+Locales\enUS.lua
+Locales\deDE.lua
+Core.lua
+Report.lua
+Options.lua
